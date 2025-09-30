@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "350580866412",
+    "project_id": "kotlininstagram-b57cf",
+    "storage_bucket": "kotlininstagram-b57cf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:350580866412:android:e3a050aa71a9fe21f70749",
+        "android_client_info": {
+          "package_name": "com.zeynepkeskin.kotlininstagram"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuSHiFvrYf8QHe4mRJ5nTHmFO57WZ36fU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
